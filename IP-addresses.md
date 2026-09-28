@@ -4,9 +4,9 @@ Windows 11: 10.2.10.216
 
 Kali: 10.2.10.211
 
-Server 3: 10.2.10.23
+Server 3(Braavos): 10.2.10.23
 
-Server 2: 10.2.10.22
+Server 2(Castelblack): 10.2.10.22
 
 DC 3(Meereen): 10.2.10.12
 
